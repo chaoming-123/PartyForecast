@@ -3,22 +3,22 @@
     "Author": "PartyForecast",
     "Name": "小队血量预测",
     "InternalName": "PartyForecast",
-    "AssemblyVersion": "1.0.0.1",
-    "Description": "在原生小队 HP 条叠加即将到来的治疗和伤害。输入 /pfhp 调整。",
+    "AssemblyVersion": "1.1.0.0",
+    "Description": "竖向机制时间轴与原生小队 HP 治疗、伤害预测。输入 /pfhp 调整。",
     "Punchline": "绿色预示治疗，红色预示伤害。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/chaoming-123/PartyForecast",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.0.0.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.0.0.1.zip",
-    "LastUpdate": 1798569053,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.1.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.1.0.0.zip",
+    "LastUpdate": 1798569847,
     "DownloadCount": 0,
     "Tags": [
       "治疗",
       "小队",
       "HP"
     ],
-    "Changelog": "修复缺失施法数据导致预测停用的问题，支持独立亲信血条，新增识别统计与异常自动恢复。尚待游戏内验证。"
+    "Changelog": "新增竖向机制时间轴、海德林普通开场同步和重复伤害预告。改进首轮全队及坦克伤害估算与绘制诊断。"
   }
 ]
