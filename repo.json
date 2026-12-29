@@ -3,22 +3,22 @@
     "Author": "PartyForecast",
     "Name": "小队血量预测",
     "InternalName": "PartyForecast",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.0.1",
     "Description": "在原生小队 HP 条叠加即将到来的治疗和伤害。输入 /pfhp 调整。",
     "Punchline": "绿色预示治疗，红色预示伤害。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/chaoming-123/PartyForecast",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.0.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.0.0.0.zip",
-    "LastUpdate": 1798544157,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.0.0.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.0.0.1.zip",
+    "LastUpdate": 1798569053,
     "DownloadCount": 0,
     "Tags": [
       "治疗",
       "小队",
       "HP"
     ],
-    "Changelog": "小队血量预测，支持治疗预估、伤害学习和护盾抵扣。尚未完成游戏内验证。"
+    "Changelog": "修复缺失施法数据导致预测停用的问题，支持独立亲信血条，新增识别统计与异常自动恢复。尚待游戏内验证。"
   }
 ]
