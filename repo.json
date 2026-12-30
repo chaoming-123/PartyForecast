@@ -3,22 +3,22 @@
     "Author": "PartyForecast",
     "Name": "小队血量预测",
     "InternalName": "PartyForecast",
-    "AssemblyVersion": "1.4.0.0",
-    "Description": "透明时间轴、独立和原生小队血量预测、持续治疗总量。输入 /pfhp 调整。",
-    "Punchline": "绿色预示治疗，红色预示伤害。",
+    "AssemblyVersion": "1.6.0.0",
+    "Description": "时间轴、职业减伤、增疗及暴击估算、可规避范围预警。输入 /pfhp 调整。",
+    "Punchline": "绿色预示治疗，橙色预警伤害，临近结算转红。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/chaoming-123/PartyForecast",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.4.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.4.0.0.zip",
-    "LastUpdate": 1798615220,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.6.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.6.0.0.zip",
+    "LastUpdate": 1798621520,
     "DownloadCount": 0,
     "Tags": [
       "治疗",
       "小队",
       "HP"
     ],
-    "Changelog": "新增透明时间轴、独立小队血条、持续治疗剩余总量和铃估算。输入 /pfhp 切换显示方式，解除锁定后可拖动锚点。"
+    "Changelog": "新增职业减伤、增疗、暴击和站位估伤。默认提前 15 秒显示橙色，最后 3 秒转红。支持副本外离战隐藏、机制标签和 BossMod 本人风险提示。输入 /pfhp 调整估算与显示。"
   }
 ]
