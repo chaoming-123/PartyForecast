@@ -3,22 +3,22 @@
     "Author": "PartyForecast",
     "Name": "小队血量预测",
     "InternalName": "PartyForecast",
-    "AssemblyVersion": "1.6.1.0",
-    "Description": "时间轴、职业减伤、增疗及暴击估算、可规避范围预警。输入 /pfhp 调整。",
+    "AssemblyVersion": "1.7.0.0",
+    "Description": "时间轴、职业减伤、增疗及暴击估算、可规避范围预警。根据实战和任务回顾自动校准增伤与易伤。输入 /pfhp 调整。",
     "Punchline": "绿色预示治疗，橙色预警伤害，临近结算转红。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/chaoming-123/PartyForecast",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.6.1.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.6.1.0.zip",
-    "LastUpdate": 1798719342,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.7.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.7.0.0.zip",
+    "LastUpdate": 1798789783,
     "DownloadCount": 0,
     "Tags": [
       "治疗",
       "小队",
       "HP"
     ],
-    "Changelog": "新增 Boss 增伤与队员易伤估算。按伤害类型、状态层数与预计结算时间修正伤害。可在 /pfhp 的「估算」页关闭。"
+    "Changelog": "新增实战与任务回顾自动校准。按副本和 Boss 分开学习增伤、易伤倍率，回放自动去重。输入 /pfhp 在数据页查看进度和本区域倍率。"
   }
 ]

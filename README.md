@@ -1,6 +1,6 @@
 # PartyForecast · 小队血量预测
 
-适用橙卫月 API 15，当前版本 1.6.1.0。插件尚未完成游戏内验证。
+适用橙卫月 API 15，当前版本 1.7.0.0。插件尚未完成游戏内验证。
 
 在 /xlsettings 的实验性功能中添加以下第三方插件库，保存后在 /xlplugins 搜索“小队血量预测”。
 
@@ -20,10 +20,16 @@ AOE 表示当前位置处于已识别的伤害范围内。AOE ~ 表示没有匹�
 
 ## 任务回顾与本地样本
 
+「数据」页默认开启自动校准。请同时保留「估算」页的职业修正与增伤开关。启用任务回顾学习后，播放回顾时也可积累样本。旧记录缺少预测时的状态，不能直接回填。
+
+每次有效结算都会对比预估与实伤。以相同副本、施法者类型、技能、职业和等级的至少 3 次无增伤命中为基准。每种增伤或易伤至少需要 3 次稳定的单状态命中，才会替换游戏表估值。护盾、多种增伤并存及不能可靠匹配的结算不用于校准。不同减伤、装备与部分特殊机制仍可能影响结果。
+
+记录仅存于插件配置目录 Calibration-v1.json。数据页可查看最近一次有效偏差及本区域已校准倍率。关闭自动校准将恢复默认倍率并保留已有记录。
+
 在 /pfhp 中开启「任务回顾学习」，播放兼容的回放时保持小队列表可见。退出回放或卸载插件时，采集结果保存到本机插件配置目录的 ReplayHits.json。回放采集仍待游戏内验证。
 
 如有自己的 LocalData.json，可放入卫月插件配置目录 pluginConfigs/PartyForecast，输入 /pfhp reload 加载。样本可为血条提供分职责估值，为时间轴提供机制标签。公开安装包仅包含插件和清单，不含个人数据或离线导入工具，插件不会自动访问 FF Logs。
 
-[下载插件安装包](https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.6.1.0.zip)
+[下载插件安装包](https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.7.0.0.zip)
 
-SHA-256　CF76A3F4AC893EEBA44CE93BF2D840DFE43CBFC9741D29E16CD90C47B600EEFF
+SHA-256　183D96D6634331F0164A502787F3983F39BE0ACD7E22999BBF7ACEEA640C4E0F
