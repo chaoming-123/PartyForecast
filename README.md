@@ -1,6 +1,6 @@
 # PartyForecast · 小队血量预测
 
-适用橙卫月 API 15，当前版本 1.7.0.0。插件尚未完成游戏内验证。
+适用橙卫月 API 15，当前版本 1.8.0.0。插件尚未完成游戏内验证。
 
 在 /xlsettings 的实验性功能中添加以下第三方插件库，保存后在 /xlplugins 搜索“小队血量预测”。
 
@@ -18,6 +18,12 @@ https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/repo.json
 
 AOE 表示当前位置处于已识别的伤害范围内。AOE ~ 表示没有匹配样本，默认以最大体力的 20% 为基准粗估。把「缺样本估伤」设为 0 可只提示。BM ! 是可选的 BossMod 本人位置风险提示，不额外计入伤害。
 
+## 进本双防
+
+插件默认在进本后 90 秒内逐人调用游戏「查看装备」，可能短暂弹窗。每位可见的玩家队友最多请求一次，开战即停止，本次副本脱战后不再重扫。亲信、任务回顾和 PvP 不自动请求。打开 /pfhp 的「估算」页可关闭此功能或展开「本次副本防御数据」。双防仅缓存在内存中。
+
+物理和魔法分别按[防御公式](https://www.akhmorning.com/allagan-studies/stats/defense/)分档计算。无样本的范围估伤直接计入防御，已有同一目标实伤不再扣一次。跨队员样本按防御倍率换算，职责样本按队内同组平均倍率作相对修正。未知伤害类型或没有双防数据时保留原估算。
+
 ## 任务回顾与本地样本
 
 「数据」页默认开启自动校准。请同时保留「估算」页的职业修正与增伤开关。启用任务回顾学习后，播放回顾时也可积累样本。旧记录缺少预测时的状态，不能直接回填。
@@ -30,6 +36,6 @@ AOE 表示当前位置处于已识别的伤害范围内。AOE ~ 表示没有匹�
 
 如有自己的 LocalData.json，可放入卫月插件配置目录 pluginConfigs/PartyForecast，输入 /pfhp reload 加载。样本可为血条提供分职责估值，为时间轴提供机制标签。公开安装包仅包含插件和清单，不含个人数据或离线导入工具，插件不会自动访问 FF Logs。
 
-[下载插件安装包](https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.7.0.0.zip)
+[下载插件安装包](https://raw.githubusercontent.com/chaoming-123/PartyForecast/main/PartyForecast-1.8.0.0.zip)
 
-SHA-256　183D96D6634331F0164A502787F3983F39BE0ACD7E22999BBF7ACEEA640C4E0F
+SHA-256　3EB08C35EE6B8F7670E3164B55B22126B7C306D3D9419EC064D4F2AFB1782B46
